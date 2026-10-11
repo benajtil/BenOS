@@ -28,8 +28,7 @@ const About = () => {
       <div className="max-w-5xl mx-auto mt-10">
         {/* Heading */}
         <h1 className="text-3xl font-bold mb-6">
-          <span className="font-sans text-3xl">{"<h1>"}</span>About Me
-          <span className="font-sans text-3xl">{"</h1>"}</span>
+          <span className="font-sans text-3xl"></span>About Me
         </h1>
 
         {/* Bio */}
@@ -58,8 +57,7 @@ const About = () => {
           {/* Left side: Objective Text */}
           <div className="flex-1">
             <h1 className="text-3xl font-bold mb-6">
-              <span className="font-sans text-3xl">{"<h1>"}</span>Objectives
-              <span className="font-sans text-3xl">{"</h1>"}</span>
+              <span className="font-sans text-3xl"></span>Objectives
             </h1>
             <p className="text-lg leading-relaxed">{about.bio.objective}</p>
           </div>
@@ -92,8 +90,8 @@ const About = () => {
           {/* Right - Hobbies */}
           <div className="space-y-4 flex flex-col relative">
             <h1 className="text-3xl font-bold mb-6">
-              <span className="font-sans text-3xl">{"<h1>"}</span>Hobbies
-              <span className="font-sans text-3xl">{"</h1>"}</span>
+              <span className="font-sans text-3xl"></span>Hobbies
+              <span className="font-sans text-3xl"></span>
             </h1>
             {about.bio.hobbies.map((hobby, index) => (
               <p key={index} className="text-lg leading-relaxed">
@@ -112,7 +110,7 @@ const About = () => {
         {/* Scopes / Focus Areas */}
         <div className="mb-10 p-4">
           <h3 className="text-xl font-bold mb-4 text-black font-mono">
-            {"<h3>"} What I Do {"</h3>"}
+            What I Do
           </h3>
 
           <ul className="list-disc list-inside grid grid-cols-3 gap-4 space-y-2 text-sm text-black">
@@ -127,7 +125,7 @@ const About = () => {
         {/* Tech Stack */}
         <div className="mb-10">
           <h3 className="text-xl font-bold mb-4 text-black font-mono">
-            {"<h3>"} Tech Stack {"</h3>"}
+            Tech Stack
           </h3>
 
           <div className="grid grid-cols-5">
@@ -161,8 +159,12 @@ const About = () => {
             Windows 95 aesthetic, blending modern development practices with a
             classic retro concept.
             <p>
-              This is my Pixel Portfolio, a personal project that I built to showcase my skills and creativity. You can check it out live at{" "}
-              <a href="https://benflorence.live/" className="text-blue-500 underline">
+              This is my Pixel Portfolio, a personal project that I built to
+              showcase my skills and creativity. You can check it out live at{" "}
+              <a
+                href="https://benflorence.live/"
+                className="text-blue-500 underline"
+              >
                 https://benflorence.live/
               </a>
             </p>

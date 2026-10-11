@@ -11,12 +11,15 @@ import Diablo from "./games/Diablo";
 import DraggableWindow from "./DraggableWindow";
 import PopupMessage from "./PopupMessage"; // ✅ New Popup component
 import "./css/Desktop.css";
-
+import Credits from "./Credits";
 const Desktop = () => {
   const [openApps, setOpenApps] = useState([]);
   const [isMobile, setIsMobile] = useState(false);
   const [showDisclaimer, setShowDisclaimer] = useState(true); // Desktop disclaimer
-  const [showMobileError, setShowMobileError] = useState(true); // Mobile error
+  const [showMobileError, setShowMobileError] = useState(true);
+  const [isShutdown, setIsShutdown] = useState(false);
+  const [isShuttingDown, setIsShuttingDown] = useState(false);
+  const [isBooting, setIsBooting] = useState(false);
 
   // ✅ Detect mobile screen
   useEffect(() => {
@@ -35,17 +38,44 @@ const Desktop = () => {
       setOpenApps([...openApps, { ...app, minimized: false }]);
     } else {
       setOpenApps(
-        openApps.map((a) => (a.id === app.id ? { ...a, minimized: false } : a))
+        openApps.map((a) => (a.id === app.id ? { ...a, minimized: false } : a)),
       );
     }
   };
 
   const toggleApp = (id) => {
     setOpenApps(
-      openApps.map((a) => (a.id === id ? { ...a, minimized: !a.minimized } : a))
+      openApps.map((a) =>
+        a.id === id ? { ...a, minimized: !a.minimized } : a,
+      ),
     );
   };
+  const handleShutdown = () => {
+    setIsShuttingDown(true);
 
+    setTimeout(() => {
+      setIsShuttingDown(false);
+      setIsBooting(true);
+
+      setTimeout(() => {
+        setIsBooting(false);
+      }, 3500);
+    }, 5000);
+  };
+
+  const handleRestart = () => {
+    setIsShuttingDown(true);
+
+    setTimeout(() => {
+      setIsShuttingDown(false);
+      setIsBooting(true);
+
+      setTimeout(() => {
+        setIsBooting(false);
+        window.location.reload();
+      }, 3500);
+    }, 3000);
+  };
   const closeApp = (id) => {
     setOpenApps(openApps.filter((a) => a.id !== id));
   };
@@ -72,14 +102,45 @@ const Desktop = () => {
       </PopupMessage>
     );
   }
+  if (isShuttingDown) {
+    return (
+      <div className="shutdown-effect">
+        <div className="shutdown-text">Windows 95 is shutting down...</div>
+      </div>
+    );
+  }
 
+  if (isBooting) {
+    return (
+      <div className="boot-screen">
+        <div className="boot-logo">
+          <div className="windows-flag">
+            <span className="red"></span>
+            <span className="green"></span>
+            <span className="blue"></span>
+            <span className="yellow"></span>
+          </div>
+
+          <div className="windows-text">
+            Microsoft
+            <strong>Windows 95</strong>
+          </div>
+        </div>
+
+        <div className="loading-container">
+          <div className="loading-bar">
+            <div className="loading-progress"></div>
+          </div>
+
+          <p>Starting Windows 95...</p>
+        </div>
+      </div>
+    );
+  }
   return (
-    <div className="desktop">
-      {/* Icons */}
+    <div className="desktop-icons">
       <Resume />
       <Portfolio />
-
-      {/* Games */}
       <div
         className="icon-container"
         onDoubleClick={() => openApp({ id: "mario", title: "Super Mario" })}
@@ -87,7 +148,6 @@ const Desktop = () => {
         <img src="./ico/mario.ico" alt="Super Mario" className="icon-img" />
         <div className="icon-title">Super Mario</div>
       </div>
-
       <div
         className="icon-container"
         onDoubleClick={() => openApp({ id: "pacman", title: "Pac-Man" })}
@@ -95,7 +155,6 @@ const Desktop = () => {
         <img src="./ico/pacman.ico" alt="Pac-Man" className="icon-img" />
         <div className="icon-title">Pac-Man</div>
       </div>
-
       <div
         className="icon-container"
         onDoubleClick={() => openApp({ id: "bomberman", title: "Bomber Man" })}
@@ -103,7 +162,6 @@ const Desktop = () => {
         <img src="./ico/bomberman.ico" alt="Bomber Man" className="icon-img" />
         <div className="icon-title">Bomber Man</div>
       </div>
-
       <div
         className="icon-container"
         onDoubleClick={() =>
@@ -117,7 +175,6 @@ const Desktop = () => {
         />
         <div className="icon-title">Mortal Kombat II</div>
       </div>
-
       <div
         className="icon-container"
         onDoubleClick={() => openApp({ id: "topgear", title: "Top Gear" })}
@@ -125,7 +182,7 @@ const Desktop = () => {
         <img src="./ico/topgear.ico" alt="Top Gear" className="icon-img" />
         <div className="icon-title">Top Gear</div>
       </div>
-
+      <Credits />
       {/* Render Windows */}
       {openApps.map(
         (app) =>
@@ -145,10 +202,10 @@ const Desktop = () => {
               {app.id === "diablo" && <Diablo />}
               {app.id === "resume" && <Resume />}
               {app.id === "portfolio" && <Portfolio />}
+              {app.id === "credits" && <Credits />}
             </DraggableWindow>
-          )
+          ),
       )}
-
       {/* ⚠️ Desktop Disclaimer Popup */}
       {showDisclaimer && (
         <PopupMessage
@@ -164,9 +221,13 @@ const Desktop = () => {
           </p>
         </PopupMessage>
       )}
-
       {/* Taskbar */}
-      <Win95 openApps={openApps} onToggleApp={toggleApp} />
+      <Win95
+        openApps={openApps}
+        onToggleApp={toggleApp}
+        onShutdown={handleShutdown}
+        onRestart={handleRestart}
+      />{" "}
     </div>
   );
 };

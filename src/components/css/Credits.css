@@ -1,0 +1,258 @@
+.credits-section {
+  position: relative;
+}
+
+.credits-window {
+  position: absolute;
+  background: #c0c0c0;
+  border: 2px solid #000;
+  box-shadow:
+    2px 2px 0 #fff inset,
+    -2px -2px 0 #808080 inset,
+    6px 6px 12px rgba(0, 0, 0, 0.5);
+  display: flex;
+  flex-direction: column;
+  z-index: 5000;
+  min-width: 500px;
+  min-height: 350px;
+}
+
+.credits-fullscreen {
+  position: fixed !important;
+  z-index: 99999;
+}
+
+.credits-titlebar {
+  height: 30px;
+  flex-shrink: 0;
+  background: linear-gradient(to right, #000080, #1084d0);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 0 8px;
+  box-sizing: border-box;
+  cursor: move;
+  font-family: Tahoma, sans-serif;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.credits-title {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.credits-title-icon {
+  color: #ffff00;
+  font-size: 14px;
+}
+
+.credits-actions {
+  display: flex;
+  gap: 2px;
+}
+
+.credits-btn {
+  width: 22px;
+  height: 20px;
+  padding: 0;
+  background: #c0c0c0;
+  color: #000;
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  font-family: "MS Sans Serif", Tahoma, sans-serif;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 15px;
+  cursor: pointer;
+}
+
+.credits-btn:active {
+  border-top: 2px solid #404040;
+  border-left: 2px solid #404040;
+  border-right: 2px solid #fff;
+  border-bottom: 2px solid #fff;
+}
+
+.credits-body {
+  flex: 1;
+  overflow: auto;
+  background: #008080;
+  padding: 15px;
+  box-sizing: border-box;
+  font-family: Tahoma, sans-serif;
+}
+
+.credits-header {
+  background: #c0c0c0;
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+  padding: 18px;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.credits-logo {
+  display: inline-block;
+  background: #000080;
+  color: white;
+  padding: 5px 15px;
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.credits-header h1 {
+  margin: 5px 0;
+  font-size: 25px;
+  color: #000;
+}
+
+.credits-header p {
+  margin: 8px 0 0;
+  color: #222;
+  font-size: 13px;
+}
+
+.credits-content {
+  background: #c0c0c0;
+  padding: 15px;
+  border-top: 2px solid #fff;
+  border-left: 2px solid #fff;
+  border-right: 2px solid #404040;
+  border-bottom: 2px solid #404040;
+}
+
+.credits-section-block {
+  margin-bottom: 18px;
+}
+
+.credits-section-block h2 {
+  margin: 0 0 8px;
+  background: #000080;
+  color: white;
+  padding: 5px 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.credit-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #808080;
+  font-size: 13px;
+}
+
+.credit-card strong {
+  font-size: 15px;
+}
+
+.credits-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.credits-list span {
+  background: #fff;
+  border: 1px solid #808080;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.credits-description {
+  background: #fff;
+  border: 1px solid #808080;
+  padding: 12px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.credits-footer {
+  margin-top: 25px;
+  padding-top: 10px;
+  border-top: 1px solid #808080;
+  text-align: center;
+  color: #404040;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.credits-resize {
+  position: absolute;
+  z-index: 10;
+}
+
+.credits-resize.top {
+  top: -3px;
+  left: 8px;
+  right: 8px;
+  height: 6px;
+  cursor: ns-resize;
+}
+
+.credits-resize.bottom {
+  bottom: -3px;
+  left: 8px;
+  right: 8px;
+  height: 6px;
+  cursor: ns-resize;
+}
+
+.credits-resize.left {
+  left: -3px;
+  top: 8px;
+  bottom: 8px;
+  width: 6px;
+  cursor: ew-resize;
+}
+
+.credits-resize.right {
+  right: -3px;
+  top: 8px;
+  bottom: 8px;
+  width: 6px;
+  cursor: ew-resize;
+}
+
+.credits-resize.top-left {
+  top: -5px;
+  left: -5px;
+  width: 10px;
+  height: 10px;
+  cursor: nwse-resize;
+}
+
+.credits-resize.top-right {
+  top: -5px;
+  right: -5px;
+  width: 10px;
+  height: 10px;
+  cursor: nesw-resize;
+}
+
+.credits-resize.bottom-left {
+  bottom: -5px;
+  left: -5px;
+  width: 10px;
+  height: 10px;
+  cursor: nesw-resize;
+}
+
+.credits-resize.bottom-right {
+  bottom: -5px;
+  right: -5px;
+  width: 10px;
+  height: 10px;
+  cursor: nwse-resize;
+}

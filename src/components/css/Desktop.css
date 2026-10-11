@@ -1,14 +1,23 @@
-.desktop {
+.desktop-icons {
   position: absolute;
   top: 0;
   left: 0;
+
   width: 100%;
-  height: 100%;
+  height: calc(100% - 40px);
+
   padding: 10px;
+  box-sizing: border-box;
+
   display: flex;
   flex-direction: column;
+  flex-wrap: wrap;
+
+  align-content: flex-start;
   align-items: flex-start;
+
   overflow: hidden;
+
   background: #008080;
   user-select: none;
 }
@@ -20,18 +29,189 @@
 }
 .icon-container {
   width: 80px;
+  height: 90px;
+
+  flex: 0 0 90px;
+
   text-align: center;
   margin: 10px;
-  cursor: pointer;
-  display: inline-block;
-}
 
+  cursor: pointer;
+}
 .icon-container .icon-title {
   margin-top: 0px;
   position: relative;
   top: -10px;
 }
+.shutdown-effect {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 999999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: shutdownFade 1s ease forwards;
+}
 
+.shutdown-text {
+  color: #aaa;
+  font-family: "MS Sans Serif", Tahoma, sans-serif;
+  font-size: 16px;
+  opacity: 0;
+  animation: shutdownText 2s ease forwards;
+}
+
+@keyframes shutdownFade {
+  0% {
+    background: #008080;
+  }
+
+  100% {
+    background: #000;
+  }
+}
+
+@keyframes shutdownText {
+  0% {
+    opacity: 0;
+  }
+
+  30% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+
+/* =========================
+   WINDOWS 95 BOOT SCREEN
+========================= */
+
+.boot-screen {
+  position: fixed;
+  inset: 0;
+  background: #000;
+  z-index: 999999;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "MS Sans Serif", Tahoma, sans-serif;
+  color: white;
+}
+
+.boot-logo {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 60px;
+}
+
+.windows-flag {
+  width: 80px;
+  height: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  gap: 3px;
+  transform: skewY(-8deg);
+}
+
+.windows-flag span {
+  display: block;
+}
+
+.windows-flag .red {
+  background: #ff0000;
+}
+
+.windows-flag .green {
+  background: #00aa00;
+}
+
+.windows-flag .blue {
+  background: #0080ff;
+}
+
+.windows-flag .yellow {
+  background: #ffff00;
+}
+
+.windows-text {
+  font-size: 25px;
+  line-height: 1.1;
+}
+
+.windows-text strong {
+  display: block;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+/* =========================
+   LOADING BAR
+========================= */
+
+.loading-container {
+  width: 420px;
+  text-align: center;
+}
+
+.loading-bar {
+  width: 100%;
+  height: 24px;
+  background: #222;
+  border: 2px solid #555;
+  box-sizing: border-box;
+  padding: 3px;
+  overflow: hidden;
+}
+
+.loading-progress {
+  height: 100%;
+  width: 0%;
+  background: #c0c0c0;
+  animation: windowsLoading 3.2s linear forwards;
+}
+
+.loading-container p {
+  margin-top: 15px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+@keyframes windowsLoading {
+  0% {
+    width: 0%;
+  }
+
+  20% {
+    width: 20%;
+  }
+
+  40% {
+    width: 40%;
+  }
+
+  60% {
+    width: 60%;
+  }
+
+  80% {
+    width: 80%;
+  }
+
+  100% {
+    width: 100%;
+  }
+}
 .icon-img {
   width: 60px;
   height: 60px;
@@ -55,14 +235,18 @@
   border-right-color: #404040;
   border-bottom-color: #404040;
   cursor: pointer;
-  box-shadow: inset -1px -1px #808080, inset 1px 1px #fff;
+  box-shadow:
+    inset -1px -1px #808080,
+    inset 1px 1px #fff;
 }
 
 .mobile-link:active {
   border: 2px solid #808080;
   border-right-color: #fff;
   border-bottom-color: #fff;
-  box-shadow: inset 1px 1px #808080, inset -1px -1px #fff;
+  box-shadow:
+    inset 1px 1px #808080,
+    inset -1px -1px #fff;
 }
 
 .mobile-error {

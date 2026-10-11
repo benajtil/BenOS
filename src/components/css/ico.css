@@ -47,3 +47,287 @@
   background: white;
   overflow: hidden;
 }
+
+.credits-window {
+  min-width: 500px;
+  min-height: 350px;
+  z-index: 5000;
+}
+
+.credits-content {
+  background: #ffffff;
+  color: #000000;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.credits-page {
+  width: 100%;
+  min-height: 100%;
+  background: #ffffff;
+  padding: 40px 30px;
+  box-sizing: border-box;
+}
+
+.credits-container {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.credits-main-title {
+  font-size: 32px;
+  line-height: 1.2;
+  margin: 0 0 25px;
+  font-weight: 700;
+  color: #111111;
+}
+
+.credits-big {
+  font-size: 70px;
+  line-height: 0.9;
+}
+
+.credits-intro {
+  max-width: 850px;
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 35px;
+  color: #222222;
+}
+
+.credits-container hr {
+  border: none;
+  border-top: 1px solid #888888;
+  margin: 35px 0;
+}
+
+.credits-section-block {
+  margin-bottom: 45px;
+}
+
+.credits-section-block h2 {
+  font-size: 28px;
+  margin: 0 0 20px;
+  color: #111111;
+}
+
+.credits-section-block p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 15px;
+  color: #222222;
+}
+
+.credits-developer {
+  border: 2px solid #777777;
+  background: #eeeeee;
+  padding: 25px;
+  box-shadow: inset 2px 2px 0 #ffffff;
+}
+
+.credits-developer h3 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+.credits-developer p {
+  margin: 5px 0;
+  font-size: 15px;
+}
+
+.credits-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+
+.credits-tech-grid div {
+  min-height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  background: #eeeeee;
+  border: 1px solid #777777;
+
+  font-family: monospace;
+  font-size: 14px;
+
+  box-shadow:
+    inset 1px 1px 0 #ffffff,
+    inset -1px -1px 0 #aaaaaa;
+}
+
+.credits-list {
+  padding-left: 25px;
+  margin: 0;
+}
+
+.credits-list li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.credits-thanks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.credits-thanks p {
+  margin: 0;
+  padding: 12px 15px;
+
+  background: #eeeeee;
+  border: 1px solid #888888;
+
+  font-family: monospace;
+  font-size: 14px;
+}
+
+.credits-message {
+  margin-top: 50px;
+  padding: 25px;
+
+  background: #eeeeee;
+
+  border: 2px solid #666666;
+
+  box-shadow:
+    inset 2px 2px 0 #ffffff,
+    inset -2px -2px 0 #aaaaaa;
+}
+
+.credits-message h2 {
+  margin-top: 0;
+  font-size: 24px;
+}
+
+.credits-message p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.credits-footer {
+  margin-top: 50px;
+  padding-top: 20px;
+  border-top: 1px solid #888888;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  gap: 6px;
+
+  text-align: center;
+
+  font-family: monospace;
+  font-size: 12px;
+
+  color: #555555;
+}
+
+.credits-footer strong {
+  font-size: 14px;
+  color: #222222;
+}
+
+/* =========================================
+   RESIZE HANDLES
+========================================= */
+
+.credits-window .resize-handle {
+  position: absolute;
+  z-index: 20;
+}
+
+.credits-window .resize-handle.top {
+  top: -4px;
+  left: 8px;
+  right: 8px;
+  height: 8px;
+  cursor: ns-resize;
+}
+
+.credits-window .resize-handle.bottom {
+  bottom: -4px;
+  left: 8px;
+  right: 8px;
+  height: 8px;
+  cursor: ns-resize;
+}
+
+.credits-window .resize-handle.left {
+  left: -4px;
+  top: 8px;
+  bottom: 8px;
+  width: 8px;
+  cursor: ew-resize;
+}
+
+.credits-window .resize-handle.right {
+  right: -4px;
+  top: 8px;
+  bottom: 8px;
+  width: 8px;
+  cursor: ew-resize;
+}
+
+.credits-window .resize-handle.top-left {
+  top: -5px;
+  left: -5px;
+  width: 12px;
+  height: 12px;
+  cursor: nwse-resize;
+}
+
+.credits-window .resize-handle.top-right {
+  top: -5px;
+  right: -5px;
+  width: 12px;
+  height: 12px;
+  cursor: nesw-resize;
+}
+
+.credits-window .resize-handle.bottom-left {
+  bottom: -5px;
+  left: -5px;
+  width: 12px;
+  height: 12px;
+  cursor: nesw-resize;
+}
+
+.credits-window .resize-handle.bottom-right {
+  bottom: -5px;
+  right: -5px;
+  width: 12px;
+  height: 12px;
+  cursor: nwse-resize;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 800px) {
+  .credits-page {
+    padding: 25px 20px;
+  }
+
+  .credits-big {
+    font-size: 50px;
+  }
+
+  .credits-main-title {
+    font-size: 26px;
+  }
+
+  .credits-tech-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .credits-thanks {
+    grid-template-columns: 1fr;
+  }
+}

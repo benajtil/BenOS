@@ -5,7 +5,7 @@ const Resume = () => {
   const [open, setOpen] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
   const [offset, setOffset] = useState({ x: 0, y: 0 });
-  const [isResizing, setIsResizing] = useState(false);
+  const [isResizing, setIsResizing] = useState(true);
   const [resizeDir, setResizeDir] = useState(null);
   const [resizeOffset, setResizeOffset] = useState({ x: 0, y: 0, rect: null });
 
