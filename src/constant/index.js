@@ -142,7 +142,7 @@ import ndmuLogo from "../assets/utilities/NDMU.avif";
 import lakbayImg from "../assets/projects/lakbaymarista.png";
 import customerImg from "../assets/projects/customersegmentation.png";
 import no404 from "../assets/projects/404.png";
-import komuImg from "../assets/projects/komu.png";
+import komuImg from "../assets/projects/Komu.png";
 
 const logos = [
   animateLogo,
@@ -289,11 +289,16 @@ const projects = [
       live: "",
     },
     image: customerImg,
-    languages: ["PHP", "Python", "JavaScript", "MySQL", "Pandas", "Scikit-learn"],
+    languages: [
+      "PHP",
+      "Python",
+      "JavaScript",
+      "MySQL",
+      "Pandas",
+      "Scikit-learn",
+    ],
     live: false,
   },
-
-
 ];
 export {
   person,
