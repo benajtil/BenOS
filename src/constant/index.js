@@ -199,8 +199,8 @@ const timeline = {
     {
       title: "2D Assets Designer",
       company: "Freelance / Roblox Projects",
-      start: "2016",
-      end: "2020",
+      start: "2019",
+      end: "2021",
       description:
         "Created UI icons, marketing banners, and 2D sprites for web projects and Roblox games.",
       logo: [animateLogo],
@@ -211,8 +211,8 @@ const timeline = {
     {
       title: "IT Technician",
       company: "Local IT Services",
-      start: "2020",
-      end: "Present",
+      start: "2021",
+      end: "2024",
       description:
         "Assembled custom PCs, managed networks, troubleshooted hardware/software issues, and provided end-user support.",
       logo: [],
@@ -223,8 +223,8 @@ const timeline = {
     {
       title: "PC Builder",
       company: "Freelance / Personal Builds",
-      start: "2020",
-      end: "Present",
+      start: "2021",
+      end: "2024",
       description:
         "Built performance desktop rigs from the ground up, selecting optimal components and ensuring system stability.",
       logo: [],
