@@ -198,11 +198,11 @@ const timeline = {
     },
     {
       title: "2D Assets Designer",
-      company: "Freelance / Roblox Projects",
+      company: "Freelance / MMORPG Web Games",
       start: "2019",
       end: "2021",
       description:
-        "Created UI icons, marketing banners, and 2D sprites for web projects and Roblox games.",
+        "Created UI icons, marketing banners, and 2D sprites for MMORPG web games using Adobe Animate.",
       logo: [animateLogo],
       certificate: "",
       modal: "",
