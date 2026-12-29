@@ -243,7 +243,7 @@ const projects = [
       "Lakbay Marista is your one‑stop digital travel guide to the most captivating sights around the Mindanao region. From the serene shores of Lake Holon and the thundering cascades of Seven Falls, to hidden cultural monuments and family‑friendly resorts, Lakbay Marista curates each destination with beautiful photography, authentic local insights, and real traveler ratings. Use our intuitive filters—Popular, Featured, New, or All—to quickly discover the perfect spot for your next adventure, then dive into detailed location info and reviews so you can plan your trip with confidence. Whether you’re a weekend wanderer or an off‑the‑beaten‑path explorer, Lakbay Marista brings the best of South Cotabato province right to your fingertips.",
     url: {
       github: "https://github.com/benajtil/lakbaymarista-tourist",
-      live: "https://lakbaymarista.online",
+      live: "",
     },
     image: lakbayImg,
     languages: ["PHP", "HTML", "CSS", "JAVASCRIPT", "MySQL"],
@@ -270,11 +270,11 @@ const projects = [
     description:
       "KOMU is a localized community platform designed to connect residents and barangay administrators through a centralized digital space. The platform provides role-based access for residents, barangay administrators, municipal administrators, and system administrators, allowing communities to publish announcements, interact with local content, submit reports, and manage barangay-specific information. The project was designed around the idea of giving each barangay its own dedicated digital community while maintaining centralized administration and access control.",
     url: {
-      github: "https://github.com/benajtil/Komu_Web",
+      github: "https://github.com/benajtil/Komu_Webv2",
       live: false,
     },
     image: komuImg,
-    languages: ["React", "JavaScript", "FastAPI", "PostgreSQL"],
+    languages: ["React", "JavaScript", "PHP", "PostgreSQL"],
     live: true,
   },
 

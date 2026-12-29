@@ -162,10 +162,10 @@ const About = () => {
               This is my Pixel Portfolio, a personal project that I built to
               showcase my skills and creativity. You can check it out live at{" "}
               <a
-                href="https://benflorence.live/"
+                href="https://benflorence.work/"
                 className="text-blue-500 underline"
               >
-                https://benflorence.live/
+                https://benflorence.work/
               </a>
             </p>
           </p>
