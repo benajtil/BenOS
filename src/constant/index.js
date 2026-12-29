@@ -185,8 +185,8 @@ const timeline = {
       display: true,
     },
     {
-      title: "Graphic Designer",
-      company: "Freelance / Personal Projects",
+      title: "Graphic Designer (Freelance / Commissions)",
+      company: "Commissions and personal projects",
       start: "2016",
       end: "Present",
       description:
@@ -197,8 +197,8 @@ const timeline = {
       display: true,
     },
     {
-      title: "2D Assets Designer",
-      company: "Freelance / MMORPG Web Games",
+      title: "2D Assets Designer (Freelance / Commissions)",
+      company: "MMORPG Web Games",
       start: "2019",
       end: "2021",
       description:
@@ -209,8 +209,8 @@ const timeline = {
       display: false,
     },
     {
-      title: "IT Technician",
-      company: "Local IT Services",
+      title: "IT Technician (Freelance / Commissions)",
+      company: "Commissions and gigs",
       start: "2021",
       end: "2024",
       description:
@@ -221,8 +221,8 @@ const timeline = {
       display: false,
     },
     {
-      title: "PC Builder",
-      company: "Freelance / Personal Builds",
+      title: "PC Builder (Freelance / Commissions)",
+      company: "Commissions and gigs",
       start: "2021",
       end: "2024",
       description:
